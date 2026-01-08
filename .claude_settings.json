@@ -1,0 +1,34 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true
+  },
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Read(./**)",
+      "Write(./**)",
+      "Edit(./**)",
+      "Glob(./**)",
+      "Grep(./**)",
+      "Read(C:\\projects\\test/**)",
+      "Write(C:\\projects\\test/**)",
+      "Edit(C:\\projects\\test/**)",
+      "Glob(C:\\projects\\test/**)",
+      "Grep(C:\\projects\\test/**)",
+      "Read(C:\\projects\\test\\.auto-claude\\specs\\001-build-a-multi-platform-web-scraping-application-wi/**)",
+      "Write(C:\\projects\\test\\.auto-claude\\specs\\001-build-a-multi-platform-web-scraping-application-wi/**)",
+      "Edit(C:\\projects\\test\\.auto-claude\\specs\\001-build-a-multi-platform-web-scraping-application-wi/**)",
+      "Bash(*)",
+      "WebFetch(*)",
+      "WebSearch(*)",
+      "mcp__context7__resolve-library-id(*)",
+      "mcp__context7__get-library-docs(*)",
+      "mcp__graphiti-memory__search_nodes(*)",
+      "mcp__graphiti-memory__search_facts(*)",
+      "mcp__graphiti-memory__add_episode(*)",
+      "mcp__graphiti-memory__get_episodes(*)",
+      "mcp__graphiti-memory__get_entity_edge(*)"
+    ]
+  }
+}
